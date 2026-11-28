@@ -1087,7 +1087,60 @@
         "meaning": "Benefics in the 6th–8th from the Moon: leadership and prosperity."
       }
     },
-    "ashtakavarga": "Ashtakavarga: the planets’ “benefic points” (bindus) for each sign. The Sarvashtakavarga total is always 337; a sign with more than 28 bindus is considered strong, fewer weak."
+    "ashtakavarga": "Ashtakavarga: the planets’ “benefic points” (bindus) for each sign. The Sarvashtakavarga total is always 337; a sign with more than 28 bindus is considered strong, fewer weak.",
+    "atmakaraka": {
+      "sun": "The Atmakaraka is the Sun: the soul's main lesson is ego, pride and directing its own light rightly. A road of leadership and recognition opens, but humility has to be learned.",
+      "moon": "The Atmakaraka is the Moon: the soul's main lesson is feeling, care and emotional steadiness. Caring for others and handling one's own feelings are at the centre of this life.",
+      "mars": "The Atmakaraka is Mars: the soul's main lesson is strength, courage and handling anger. A soul that fights, protects and acts; staying away from violence is learned.",
+      "mercury": "The Atmakaraka is Mercury: the soul's main lesson is the word, thought and communication. Growth through knowledge and language; using the power of words responsibly is learned.",
+      "jupiter": "The Atmakaraka is Jupiter: the soul's main lesson is wisdom, faith and teaching. Showing others the way, without always counting oneself right, is learned.",
+      "venus": "The Atmakaraka is Venus: the soul's main lesson is love, relationship and pleasure. Balance in love, living beauty as a value and freedom from dependence are learned.",
+      "saturn": "The Atmakaraka is Saturn: the soul's main lesson is effort, patience and responsibility. Life matures through difficulty; endurance and respect for others' burdens are learned."
+    },
+    "karakas": {
+      "atma": {
+        "name": "Atmakaraka (soul)",
+        "meaning": "the soul's main wish and the central lesson of this life."
+      },
+      "amatya": {
+        "name": "Amatyakaraka (career)",
+        "meaning": "career, advisers and what helps the soul's work."
+      },
+      "bhratri": {
+        "name": "Bhratrikaraka (siblings, teacher)",
+        "meaning": "siblings, initiative and sometimes the teacher."
+      },
+      "matri": {
+        "name": "Matrikaraka (mother)",
+        "meaning": "the mother, education, emotional support."
+      },
+      "putra": {
+        "name": "Putrakaraka (children)",
+        "meaning": "children, creativity, intelligence and students."
+      },
+      "gnati": {
+        "name": "Gnatikaraka (rivals)",
+        "meaning": "rivals, illness, obstacles and overcoming them."
+      },
+      "dara": {
+        "name": "Darakaraka (spouse)",
+        "meaning": "the spouse and close partnership."
+      }
+    },
+    "ketuHouse": {
+      "1": "Ketu in the 1st house: the soul has already been through self-assertion; it grows through others and relationships more than through personal ambition.",
+      "2": "Ketu in the 2nd house: material values and saving are familiar from the past; this life brings depth, shared resources and transformation forward.",
+      "3": "Ketu in the 3rd house: communication and skills are ready; this life turns to a wider worldview, belief and the search for higher meaning.",
+      "4": "Ketu in the 4th house: there is past experience of home and family; this life brings a public role, career and responsibility forward.",
+      "5": "Ketu in the 5th house: creativity and personal brilliance are familiar; this life turns to the collective, friendship and shared goals.",
+      "6": "Ketu in the 6th house: work, service and order come from the past; this life brings spirituality, surrender and the inner world forward.",
+      "7": "Ketu in the 7th house: past experience of relationships is strong; this life brings finding one's own identity and independence forward.",
+      "8": "Ketu in the 8th house: crisis, secrets and transformation are familiar; this life brings stability, one's own values and a material base forward.",
+      "9": "Ketu in the 9th house: belief and philosophy come from the past; this life brings practical knowledge, communication and the close circle forward.",
+      "10": "Ketu in the 10th house: status and career were lived in the past; this life brings home, family and inner security forward.",
+      "11": "Ketu in the 11th house: groups and the collective are familiar; this life brings personal creativity, the heart and self-expression forward.",
+      "12": "Ketu in the 12th house: spirituality and solitude are familiar from the past (a strong place for Ketu); this life brings daily work, service and practicality forward."
+    }
   },
   "numerology": {
     "numbers": {
@@ -2471,6 +2524,16 @@
       "capricorn": "Bright path: responsibility, keeping your word and protecting the vulnerable.",
       "aquarius": "Bright path: friendship, freedom and contributing to a better future for all.",
       "pisces": "Bright path: compassion, forgiveness and spiritual support."
+    },
+    "retro": {
+      "mercury": "Mercury retrograde: in the karmic tradition a theme of unfinished words and thoughts. A deep mind that thinks twice; the lesson is to say what you think clearly and in time, and to finish what you learn.",
+      "venus": "Venus retrograde: themes of love and value left over from the past. Old scenarios can repeat in relationships; the lesson is to love yourself and to rethink what you truly value.",
+      "mars": "Mars retrograde: will and anger turned inward. Strength works from within rather than directly; the lesson is not to suppress anger but to turn it into purposeful energy.",
+      "jupiter": "Jupiter retrograde: rebuilding belief and meaning from one's own experience. Ready answers do not satisfy; the lesson is to find your own wisdom and share it.",
+      "saturn": "Saturn retrograde: a theme of responsibility and fear from the past. The inner critic can be strong; the lesson is to set your own rules and to be fair to yourself.",
+      "uranus": "Uranus retrograde: inner freedom and individuality. Change comes more from within than from outside; the lesson is to stay true to your truth and live it step by step.",
+      "neptune": "Neptune retrograde: inner intuition and spiritual search. An ability to see through illusions sooner; the lesson is to join the dream with reality.",
+      "pluto": "Pluto retrograde: deep, personal transformation. The theme of power is worked through from within; the lesson is to let go of control and trust your inner strength."
     }
   },
   "moonCalendar": {
@@ -4244,6 +4307,67 @@
         "do": "Good for deep renewal, investment, psychological work and root reform.",
         "avoid": "Putting off a chance for big change out of fear."
       }
+    }
+  },
+  "lifePath": {
+    "numberAdvice": {
+      "1": "Open your own way: do not leave the decision to others; start something of your own, however small, and finish it.",
+      "2": "See cooperation as a strength: choose partners, listen, be patient, but do not be afraid to speak your mind.",
+      "3": "Express yourself: write, speak, create. Focus your talent on a few things instead of scattering it.",
+      "4": "Build a firm base: planning, order and steady work are your way. Do not leave a task half done.",
+      "5": "Meet change with curiosity rather than fear, but join freedom with responsibility and avoid excess.",
+      "6": "Care and responsibility are your mission: support your family and close ones, but do not forget yourself.",
+      "7": "Go deeper: learn, research, give time to thinking alone. Look for the answer inside, then share it.",
+      "8": "Learn to handle power and money well: set goals, take responsibility and use the result for others too.",
+      "9": "Serve others and be able to let the old go: forgiving, concluding and seeing the big picture is your work.",
+      "11": "Trust your inspiration and pass it on: join intuition with practical work and protect your sensitivity.",
+      "22": "Build big: turn the idea into a real project, plan for the long term and bring others into the work.",
+      "33": "Teach and help with love: while supporting others, remember to keep your own boundaries."
+    },
+    "saturnAdvice": {
+      "1": "Take responsibility for yourself: work with discipline on your health, appearance and your own decisions.",
+      "2": "Build a steady system for money and values: a budget, savings and patient steps to turn talent into income.",
+      "3": "Develop thinking and speech with discipline: give time to learning, writing and speaking clearly.",
+      "4": "Handle home and family matters responsibly: inner security and building your own home are your work.",
+      "5": "Take creativity seriously: turning a hobby into a profession and responsibility for children give you strength.",
+      "6": "Bring order to daily work and health: routine, habits and professional skill are your support.",
+      "7": "Learn commitment and balance in relationships: approach contracts and partnership seriously, without haste.",
+      "8": "Face shared money, debt and crises honestly: learn to let go of control and to trust others.",
+      "9": "Strengthen your worldview with learning: education, travel and grounding your own beliefs matter.",
+      "10": "Build the career step by step: a long-term goal, responsibility and patience take you to the top.",
+      "11": "Take responsibility in friendships and groups: few but reliable bonds and a real plan for the future.",
+      "12": "Give time to your inner world: solitude, rest and spiritual practice help dissolve fears."
+    }
+  },
+  "love": {
+    "role": {
+      "venus": "Venus: what and how you love",
+      "mars": "Mars: desire and attraction",
+      "moon": "Moon: emotional needs"
+    },
+    "dsc": {
+      "aries": "Descendant in Aries: you are drawn to brave, direct and enterprising people. You want liveliness and independence in a relationship; the lesson is to turn struggle into cooperation.",
+      "taurus": "Descendant in Taurus: you look for a steady, reliable, calm and sensual partner. Security and loyalty matter in a relationship; the lesson is to leave room for change too.",
+      "gemini": "Descendant in Gemini: clever, talkative, curious and light-hearted people draw you. Conversation and variety matter in a relationship.",
+      "cancer": "Descendant in Cancer: you want a caring, family-minded and sensitive partner. The relationship is built on home and emotional closeness.",
+      "leo": "Descendant in Leo: bright, generous, self-confident people draw you. Admiration and joy matter in a relationship; the lesson is to show your own light too.",
+      "virgo": "Descendant in Virgo: you look for a practical, attentive partner who likes to help. The relationship grows through daily care and real support.",
+      "libra": "Descendant in Libra: you want a graceful, fair, accommodating partner. Harmony and equality matter most in a relationship.",
+      "scorpio": "Descendant in Scorpio: deep, passionate, strong people draw you. The relationship is intense and transforming; the lesson is trust and letting go of control.",
+      "sagittarius": "Descendant in Sagittarius: you look for a free, optimistic partner who loves travel and philosophy. Growing together matters in a relationship.",
+      "capricorn": "Descendant in Capricorn: you want a serious, responsible, mature partner. The relationship strengthens over time; long-term commitment matters.",
+      "aquarius": "Descendant in Aquarius: an unusual, independent partner who is also a friend draws you. Freedom and friendship matter in a relationship.",
+      "pisces": "Descendant in Pisces: you look for a romantic, sensitive, spiritual partner. The relationship gives a deep bond; the lesson is not to idealise the partner."
+    },
+    "compositePoint": {
+      "sun": "Composite Sun: the couple's shared purpose and what you create together.",
+      "moon": "Composite Moon: the couple's emotional life, home and care for each other.",
+      "venus": "Composite Venus: love, pleasure and the joy you take in each other.",
+      "mars": "Composite Mars: the couple's energy, passion, quarrels and acting together.",
+      "jupiter": "Composite Jupiter: growing together, faith and luck.",
+      "saturn": "Composite Saturn: commitment, testing and the durability of the relationship.",
+      "asc": "Composite Ascendant: how the couple appears to the world and new beginnings together.",
+      "mc": "Composite MC: the couple's public role, shared goal and plans for the future."
     }
   }
 }

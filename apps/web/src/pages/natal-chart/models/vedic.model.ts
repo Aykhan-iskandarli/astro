@@ -53,6 +53,7 @@ export default class VedicModel {
     public dashaBalanceYears: number | null = null;
     public mahadashas: IDashaPeriod[] = [];
     public sadeSati: ISadeSati | null = null;
+    public charaKarakas: {karaka: string; planet: string; degreeInSign: number; sign: string; house: number | null}[] = [];
     public divisional: Record<string, {d3: string; d7: string; d10: string; d12: string}> = {};
     public yogas: {id: string; planets: string[]}[] = [];
     public ashtakavarga: {signs: string[]; bav: Record<string, number[]>; sav: number[]; total: number} | null = null;
@@ -64,6 +65,11 @@ export default class VedicModel {
         this._setGrahas(item);
         this._setDasha(item);
         this._setSadeSati(item);
+        this._setCharaKarakas(item);
+    }
+
+    private _setCharaKarakas({charaKarakas}: any) {
+        this.charaKarakas = charaKarakas ?? [];
     }
 
     private _setSadeSati({sadeSati, extras}: any) {

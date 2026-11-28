@@ -14,6 +14,7 @@ export enum Routes {
     questions = '/questions',
     dashboard = '/panel',
     rectification = '/rectification',
+    lifePath = '/life-path',
     profiles = '/profiles',
     privacyPolicy = '/privacy-policy',
 }

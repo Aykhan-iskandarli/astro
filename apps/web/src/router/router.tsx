@@ -20,6 +20,7 @@ const PastEventsComponent = lazyWithPreload(() => import('../pages/past-events/p
 const QuestionsComponent = lazyWithPreload(() => import('../pages/questions/questions.component'));
 const DashboardComponent = lazyWithPreload(() => import('../pages/dashboard/dashboard.component'));
 const RectificationComponent = lazyWithPreload(() => import('../pages/rectification/rectification.component'));
+const LifePathComponent = lazyWithPreload(() => import('../pages/life-path/life-path.component'));
 const LifeTimelineComponent = lazyWithPreload(() => import('../pages/life-timeline/life-timeline.component'));
 const GlossaryComponent = lazyWithPreload(() => import('../pages/glossary/glossary.component'));
 const PrivacyPolicyComponent = lazyWithPreload(() => import('../pages/privacy-policy/privacy-policy.component'));
@@ -41,6 +42,7 @@ export const preloadRoute = (pathname: string) => {
     if (path === Routes.questions) return QuestionsComponent.preload();
     if (path === Routes.dashboard) return DashboardComponent.preload();
     if (path === Routes.rectification) return RectificationComponent.preload();
+    if (path === Routes.lifePath) return LifePathComponent.preload();
     if (path === Routes.lifeTimeline) return LifeTimelineComponent.preload();
     if (path === Routes.glossary) return GlossaryComponent.preload();
     if (path === Routes.privacyPolicy) return PrivacyPolicyComponent.preload();
@@ -110,6 +112,10 @@ const router = createBrowserRouter([
             {
                 path: Routes.rectification,
                 element: withSuspense(<RectificationComponent/>),
+            },
+            {
+                path: Routes.lifePath,
+                element: withSuspense(<LifePathComponent/>),
             },
             {
                 path: Routes.lifeTimeline,

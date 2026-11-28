@@ -196,3 +196,15 @@ def test_yogas_shape_and_kemadruma_exclusive():
 def test_ashtakavarga_needs_lagna():
     b = BIRTHS["baku-1990"].model_copy(update={"time": None})
     assert _vedic.calculate(b)["extras"]["ashtakavarga"] is None
+
+
+def test_chara_karakas_rank_the_seven_planets_by_degree_in_sign():
+    from conftest import BIRTHS
+    out = MODULES["vedic.chart"].calculate(BIRTHS["baku-1990"])
+    k = out["charaKarakas"]
+    assert [x["karaka"] for x in k] == ["atma", "amatya", "bhratri", "matri", "putra", "gnati", "dara"]
+    assert {x["planet"] for x in k} == {"sun", "moon", "mars", "mercury", "jupiter", "venus", "saturn"}
+    by_id = {g["id"]: g for g in out["grahas"]}
+    degs = [by_id[x["planet"]]["longitude"] % 30 for x in k]
+    assert degs == sorted(degs, reverse=True)
+    assert k[0]["degreeInSign"] == pytest.approx(degs[0], abs=1e-3)

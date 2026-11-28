@@ -1087,7 +1087,60 @@
         "meaning": "Xeyirli planetlər Aydan 6–8-ci evlərdə: liderlik və rifah."
       }
     },
-    "ashtakavarga": "Ashtakavarga: hər bürc üçün planetlərin “xeyir nöqtələri” (bindu). Sarvashtakavarga cəmi həmişə 337-dir; 28-dən çox bindu olan bürc güclü, az olan zəif sayılır."
+    "ashtakavarga": "Ashtakavarga: hər bürc üçün planetlərin “xeyir nöqtələri” (bindu). Sarvashtakavarga cəmi həmişə 337-dir; 28-dən çox bindu olan bürc güclü, az olan zəif sayılır.",
+    "atmakaraka": {
+      "sun": "Atmakaraka Günəşdir: ruhun əsas dərsi eqo, qürur və öz işığını düzgün yerə yönəltməkdir. Liderlik və tanınma yolu açılır, amma təvazökarlıq öyrənilməlidir.",
+      "moon": "Atmakaraka Aydır: ruhun əsas dərsi hisslər, qayğı və emosional sabitlikdir. Başqalarına qayğı göstərmək və öz hisslərini idarə etmək bu həyatın mərkəzindədir.",
+      "mars": "Atmakaraka Marsdır: ruhun əsas dərsi güc, cəsarət və qəzəbin idarə olunmasıdır. Mübarizə edən, qoruyan və hərəkətə keçən ruh; zorakılıqdan uzaq durmaq öyrənilir.",
+      "mercury": "Atmakaraka Merkuridir: ruhun əsas dərsi söz, düşüncə və ünsiyyətdir. Bilik və dil vasitəsilə inkişaf, sözün gücünü məsuliyyətlə işlətmək öyrənilir.",
+      "jupiter": "Atmakaraka Yupiterdir: ruhun əsas dərsi müdriklik, inam və müəllimlikdir. Başqalarına yol göstərmək, amma özünü həmişə haqlı saymamaq öyrənilir.",
+      "venus": "Atmakaraka Veneradır: ruhun əsas dərsi sevgi, münasibət və zövqdür. Sevgidə tarazlıq, gözəlliyi dəyər kimi yaşamaq və asılılıqdan azad olmaq öyrənilir.",
+      "saturn": "Atmakaraka Saturndur: ruhun əsas dərsi zəhmət, səbir və məsuliyyətdir. Həyat çətinliklərlə yetkinləşdirir; dözüm və başqalarının yükünə hörmət öyrənilir."
+    },
+    "karakas": {
+      "atma": {
+        "name": "Atmakaraka (ruh)",
+        "meaning": "ruhun əsas arzusu və bu həyatın mərkəzi dərsi."
+      },
+      "amatya": {
+        "name": "Amatyakaraka (peşə)",
+        "meaning": "karyera, məsləhətçi və ruhun işinə kömək edən."
+      },
+      "bhratri": {
+        "name": "Bhratrikaraka (qardaş, müəllim)",
+        "meaning": "qardaş-bacı, təşəbbüs və bəzən müəllim."
+      },
+      "matri": {
+        "name": "Matrikaraka (ana)",
+        "meaning": "ana, təhsil, emosional dayaq."
+      },
+      "putra": {
+        "name": "Putrakaraka (uşaqlar)",
+        "meaning": "uşaqlar, yaradıcılıq, ağıl və şagirdlər."
+      },
+      "gnati": {
+        "name": "Gnatikaraka (rəqiblər)",
+        "meaning": "rəqiblər, xəstəliklər, maneələr və onları aşmaq."
+      },
+      "dara": {
+        "name": "Darakaraka (həyat yoldaşı)",
+        "meaning": "həyat yoldaşı və yaxın tərəfdaşlıq."
+      }
+    },
+    "ketuHouse": {
+      "1": "Ketu 1-ci evdə: ruh özünü təsdiqləmək mövzusunu artıq keçib; şəxsi ambisiyalardan çox, başqaları və münasibətlərlə inkişaf edir.",
+      "2": "Ketu 2-ci evdə: maddi dəyərlər və yığım keçmişdən tanışdır; bu həyatda dərinlik, ortaq resurslar və çevrilmə önə çıxır.",
+      "3": "Ketu 3-cü evdə: ünsiyyət və bacarıqlar hazırdır; bu həyat daha geniş dünyagörüşü, inanc və ali məna axtarışına yönəlir.",
+      "4": "Ketu 4-cü evdə: ev və ailə mövzusunda keçmiş təcrübə var; bu həyatda ictimai rol, karyera və məsuliyyət önə çıxır.",
+      "5": "Ketu 5-ci evdə: yaradıcılıq və şəxsi parlaqlıq tanışdır; bu həyat kollektiv, dostluq və ümumi məqsədlərə yönəlir.",
+      "6": "Ketu 6-cı evdə: iş, xidmət və nizam keçmişdən gəlir; bu həyatda mənəviyyat, təslimiyyət və daxili dünya önə çıxır.",
+      "7": "Ketu 7-ci evdə: münasibətlərdə keçmiş təcrübə güclüdür; bu həyatda öz şəxsiyyətini tapmaq və müstəqillik önə çıxır.",
+      "8": "Ketu 8-ci evdə: böhran, sirr və çevrilmə tanışdır; bu həyatda sabitlik, öz dəyərləri və maddi təməl önə çıxır.",
+      "9": "Ketu 9-cu evdə: inanc və fəlsəfə keçmişdən gəlir; bu həyatda praktik bilik, ünsiyyət və yaxın ətraf önə çıxır.",
+      "10": "Ketu 10-cu evdə: status və karyera keçmişdə yaşanıb; bu həyatda ev, ailə və daxili təhlükəsizlik önə çıxır.",
+      "11": "Ketu 11-ci evdə: qruplar və kollektiv tanışdır; bu həyatda şəxsi yaradıcılıq, ürək və özünüifadə önə çıxır.",
+      "12": "Ketu 12-ci evdə: mənəviyyat və təklik keçmişdən tanışdır (Ketu üçün güclü yer sayılır); bu həyatda gündəlik iş, xidmət və praktiklik önə çıxır."
+    }
   },
   "numerology": {
     "numbers": {
@@ -2471,6 +2524,16 @@
       "capricorn": "İşıqlı yol: məsuliyyət, sözünüzün üstündə durmaq və zəifləri qorumaq.",
       "aquarius": "İşıqlı yol: dostluq, azadlıq və hamı üçün daha yaxşı gələcəyə töhfə.",
       "pisces": "İşıqlı yol: mərhəmət, bağışlamaq və mənəvi dəstək."
+    },
+    "retro": {
+      "mercury": "Retroqrad Merkuri: karmik ənənədə yarımçıq qalmış söz və düşüncə mövzusu. Dərin, ikinci dəfə düşünən zehin; dərs fikrini vaxtında və aydın demək, öyrəndiyini tamamlamaqdır.",
+      "venus": "Retroqrad Venera: keçmişdən qalmış sevgi və dəyər mövzuları. Münasibətlərdə köhnə ssenarilər təkrarlana bilər; dərs özünü sevmək və nəyə həqiqətən dəyər verdiyini yenidən düşünməkdir.",
+      "mars": "Retroqrad Mars: içəri yönəlmiş iradə və qəzəb. Güc birbaşa yox, daxildən işləyir; dərs qəzəbi basdırmamaq, onu məqsədli enerjiyə çevirməkdir.",
+      "jupiter": "Retroqrad Yupiter: inanc və mənanı öz təcrübəsi ilə yenidən qurmaq. Hazır cavablar qane etmir; dərs öz müdrikliyini tapmaq və onu paylaşmaqdır.",
+      "saturn": "Retroqrad Saturn: keçmişdən gələn məsuliyyət və qorxu mövzusu. Daxili tənqidçi güclü ola bilər; dərs öz qaydalarını qurmaq və özünə qarşı ədalətli olmaqdır.",
+      "uranus": "Retroqrad Uran: daxili azadlıq və fərdilik. Dəyişiklik çöldən çox içəridən gəlir; dərs öz həqiqətinə sadiq qalıb onu yavaş-yavaş həyata keçirməkdir.",
+      "neptune": "Retroqrad Neptun: daxili sezgi və mənəvi axtarış. İllüziyaları daha tez görmək bacarığı; dərs xəyalı reallıqla birləşdirməkdir.",
+      "pluto": "Retroqrad Pluton: dərin, şəxsi çevrilmə. Güc mövzusu daxildən işlənir; dərs nəzarəti buraxmaq və daxili gücünə etibar etməkdir."
     }
   },
   "moonCalendar": {
@@ -4244,6 +4307,67 @@
         "do": "Dərin yenilənmə, investisiya, psixoloji iş və köklü islahat üçün əlverişlidir.",
         "avoid": "Böyük dəyişiklik imkanını qorxu üzündən təxirə salmaq."
       }
+    }
+  },
+  "lifePath": {
+    "numberAdvice": {
+      "1": "Öz yolunuzu özünüz açın: qərarı başqasına buraxmayın, kiçik də olsa öz təşəbbüsünüzü başladın və sona çatdırın.",
+      "2": "Əməkdaşlığı güc kimi görün: tərəfdaş seçin, dinləyin, səbir edin; amma öz fikrinizi deməkdən qorxmayın.",
+      "3": "Özünüzü ifadə edin: yazın, danışın, yaradın. İstedadınızı səpələmək yerinə bir neçə işə yönəldin.",
+      "4": "Möhkəm təməl qurun: plan, nizam və ardıcıl zəhmət sizin yolunuzdur. Bir işi yarımçıq qoymayın.",
+      "5": "Dəyişikliyi qorxu ilə yox, maraqla qarşılayın; amma azadlığı məsuliyyətlə birləşdirin və ifratdan çəkinin.",
+      "6": "Qayğı və məsuliyyət sizin missiyanızdır: ailəyə və yaxınlara dəstək olun, amma özünüzü unutmayın.",
+      "7": "Dərinləşin: öyrənin, araşdırın, təklikdə düşünməyə vaxt ayırın. Cavabı içəridə axtarın, sonra paylaşın.",
+      "8": "Gücü və pulu düzgün idarə etməyi öyrənin: məqsəd qoyun, məsuliyyət götürün, nəticəni başqaları üçün də istifadə edin.",
+      "9": "Başqalarına xidmət edin və köhnəni buraxmağı bacarın: bağışlamaq, yekunlaşdırmaq və böyük mənzərəni görmək sizin işinizdir.",
+      "11": "İlhamınıza güvənin və onu başqalarına ötürün: sezginizi praktik işlə birləşdirin, həssaslığınızı qoruyun.",
+      "22": "Böyük qurun: ideyanı real layihəyə çevirin, uzunmüddətli plan qurun və başqalarını da bu işə cəlb edin.",
+      "33": "Sevgi ilə öyrədin və kömək edin: başqalarına dəstək olarkən öz sərhədlərinizi qorumağı unutmayın."
+    },
+    "saturnAdvice": {
+      "1": "Özünüzə görə məsuliyyət götürün: sağlamlıq, görünüş və öz qərarlarınız üzərində intizamla işləyin.",
+      "2": "Pul və dəyərlərdə sabit sistem qurun: büdcə, yığım, istedadı gəlirə çevirmək üçün səbirli addımlar.",
+      "3": "Düşüncə və nitqi intizamla inkişaf etdirin: öyrənməyə, yazmağa və aydın danışmağa vaxt ayırın.",
+      "4": "Ev və ailə məsələlərini məsuliyyətlə həll edin: daxili təhlükəsizlik və öz evinizi qurmaq sizin işinizdir.",
+      "5": "Yaradıcılığa ciddi yanaşın: hobbini peşəyə çevirmək və uşaqlarla bağlı məsuliyyət sizə güc verir.",
+      "6": "Gündəlik iş və sağlamlıqda nizam qurun: rejim, vərdişlər və peşəkar bacarıq sizin dayağınızdır.",
+      "7": "Münasibətlərdə öhdəlik və tarazlıq öyrənin: müqavilə və tərəfdaşlığa tələsmədən, ciddi yanaşın.",
+      "8": "Ortaq pul, borc və böhranlarla dürüst üzləşin: nəzarəti buraxmağı və başqalarına etibar etməyi öyrənin.",
+      "9": "Dünyagörüşünüzü öyrənmə ilə möhkəmləndirin: təhsil, səyahət və öz inamınızı əsaslandırmaq vacibdir.",
+      "10": "Karyeranı addım-addım qurun: uzunmüddətli məqsəd, məsuliyyət və səbir sizi zirvəyə aparır.",
+      "11": "Dostluq və qruplarda məsuliyyət götürün: az, amma etibarlı əlaqələr və gələcəyə real plan qurun.",
+      "12": "Daxili dünyanıza vaxt ayırın: təklik, istirahət və mənəvi təcrübə qorxuları əritməyə kömək edir."
+    }
+  },
+  "love": {
+    "role": {
+      "venus": "Venera: nəyi və necə sevirsiniz",
+      "mars": "Mars: istək və cazibə",
+      "moon": "Ay: emosional ehtiyaclar"
+    },
+    "dsc": {
+      "aries": "Desendent Qoçda: sizi cəsur, birbaşa və təşəbbüskar insanlar cəlb edir. Münasibətdə canlılıq və müstəqillik istəyirsiniz; dərs mübarizəni əməkdaşlığa çevirməkdir.",
+      "taurus": "Desendent Buğada: sabit, etibarlı, sakit və duyğusal tərəfdaş axtarırsınız. Münasibətdə təhlükəsizlik və sədaqət vacibdir; dərs dəyişikliyə də yer qoymaqdır.",
+      "gemini": "Desendent Əkizlərdə: ağıllı, danışan, maraqlı və yüngül ruhlu insanlar sizi cəlb edir. Münasibətdə söhbət və müxtəliflik vacibdir.",
+      "cancer": "Desendent Xərçəngdə: qayğıkeş, ailəcanlı və həssas tərəfdaş istəyirsiniz. Münasibət ev və emosional yaxınlıq üzərində qurulur.",
+      "leo": "Desendent Şirdə: parlaq, səxavətli, özünə inamlı insanlar sizi cəlb edir. Münasibətdə heyranlıq və sevinc vacibdir; dərs öz işığınızı da göstərməkdir.",
+      "virgo": "Desendent Qızda: praktik, diqqətli, kömək etməyi sevən tərəfdaş axtarırsınız. Münasibət gündəlik qayğı və real dəstəklə güclənir.",
+      "libra": "Desendent Tərəzidə: zərif, ədalətli, uzlaşan tərəfdaş istəyirsiniz. Münasibətdə ahəng və bərabərlik ən vacibdir.",
+      "scorpio": "Desendent Əqrəbdə: dərin, ehtiraslı, güclü insanlar sizi cəlb edir. Münasibət intensiv və çevirici olur; dərs etibar və nəzarəti buraxmaqdır.",
+      "sagittarius": "Desendent Oxatanda: azad, optimist, səyahəti və fəlsəfəni sevən tərəfdaş axtarırsınız. Münasibətdə birlikdə böyümək vacibdir.",
+      "capricorn": "Desendent Oğlaqda: ciddi, məsuliyyətli, yetkin tərəfdaş istəyirsiniz. Münasibət zamanla möhkəmlənir, uzunmüddətli öhdəlik önəmlidir.",
+      "aquarius": "Desendent Dolçada: qeyri-adi, müstəqil, dost kimi tərəfdaş sizi cəlb edir. Münasibətdə azadlıq və dostluq vacibdir.",
+      "pisces": "Desendent Balıqlarda: romantik, həssas, mənəvi tərəfdaş axtarırsınız. Münasibət dərin bağlılıq verir; dərs tərəfdaşı idealizə etməməkdir."
+    },
+    "compositePoint": {
+      "sun": "Kompozit Günəş: cütün ümumi məqsədi və birlikdə nə yaratdığı.",
+      "moon": "Kompozit Ay: cütün emosional həyatı, ev və bir-birinə qayğı.",
+      "venus": "Kompozit Venera: sevgi, zövq və bir-birindən aldığınız sevinc.",
+      "mars": "Kompozit Mars: cütün enerjisi, ehtiras, mübahisə və birgə hərəkət.",
+      "jupiter": "Kompozit Yupiter: birlikdə böyümə, inam və şans.",
+      "saturn": "Kompozit Saturn: öhdəlik, sınaq və münasibətin dayanıqlığı.",
+      "asc": "Kompozit Assendent: cütün dünyaya necə göründüyü və birlikdə başlanğıclar.",
+      "mc": "Kompozit MC: cütün ictimai rolu, ortaq məqsəd və gələcək planları."
     }
   }
 }

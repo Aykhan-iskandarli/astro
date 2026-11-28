@@ -17,6 +17,7 @@ import BirthFormComponent from '../birth-form/birth-form.component';
 import SavedChartsComponent from '../saved-charts/saved-charts.component';
 import CompositeViewComponent from '../composite-view/composite-view.component';
 import CompatSummaryComponent from '../compat-summary/compat-summary.component';
+import CoupleYearComponent from '../couple-year/couple-year.component';
 import {useSynastryPanelStyles} from './synastry-panel.style';
 
 const ELEMENT_COLORS: Record<string, string> = {fire: colors.fire, earth: colors.earth, air: colors.air, water: colors.water};
@@ -198,7 +199,10 @@ const SynastryPanelComponent = () => {
                     </>
                     )}
                     {birthInput && partner ? (
+                        <>
                         <CompatSummaryComponent first={birthInput} second={partner} firstName={firstName} secondName={secondName}/>
+                        <CoupleYearComponent first={birthInput} second={partner}/>
+                        </>
                     ) : null}
                 </>
             )}

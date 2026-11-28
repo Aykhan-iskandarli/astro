@@ -137,3 +137,24 @@ def test_score_levels(value, level):
 def test_registered():
     assert MODULES["western.transits"] is transits and MODULES["western.synastry"] is synastry
     assert time  # imported for fixtures readability
+
+
+def test_composite_timeline_hits_are_exact_on_the_composite_points():
+    from datetime import date as _date
+    from astra_engine.western import composite as _comp
+    from astra_engine.sky.common import longitude as _lon, jd_of as _jdof
+    from datetime import datetime as _dtm
+    a, b = BIRTHS["baku-1990"], list(BIRTHS.values())[1]
+    out = _comp.timeline(a, b, _date(2026, 1, 1), 365)
+    chart = _comp.calculate(a, b)
+    targets = {p["id"]: p["longitude"] for p in chart["points"]}
+    if chart["angles"]:
+        targets.update({k: chart["angles"][k]["longitude"] for k in ("asc", "mc")})
+    angles = {"conjunction": 0, "sextile": 60, "square": 90, "trine": 120, "opposition": 180}
+    assert out["events"]
+    for e in out["events"]:
+        jd = _jdof(_dtm.fromisoformat(e["at"].replace("Z", "+00:00")))
+        d = abs((_lon(e["transit"], jd)[0] - targets[e["composite"]]) % 360)
+        assert min(d, 360 - d) == pytest.approx(angles[e["aspect"]], abs=0.01)
+    with pytest.raises(ValueError):
+        _comp.timeline(a, b, _date(2026, 1, 1), 999)

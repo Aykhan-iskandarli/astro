@@ -12,10 +12,11 @@ import ChartGenerationComponent from '../chart-generation/chart-generation.compo
 import ChartSummaryComponent from '../chart-summary/chart-summary.component';
 import ChartThemesComponent from '../chart-themes/chart-themes.component';
 import ChartHealthComponent from '../chart-health/chart-health.component';
+import ChartLoveComponent from '../chart-love/chart-love.component';
 import {useDepthTabsStyles} from './depth-tabs.style';
 import {IDepthTabs} from './depth-tabs';
 
-type Section = 'summary' | 'themes' | 'general' | 'power' | 'saturnPluto' | 'draconic' | 'generation' | 'aspects' | 'career' | 'finance' | 'health';
+type Section = 'summary' | 'themes' | 'general' | 'power' | 'saturnPluto' | 'draconic' | 'generation' | 'aspects' | 'career' | 'finance' | 'health' | 'love';
 
 // The deep-analysis tab: the general reading and the life areas (career, finances, health), one at a time.
 const DepthTabsComponent = ({chart}: IDepthTabs) => {
@@ -38,6 +39,7 @@ const DepthTabsComponent = ({chart}: IDepthTabs) => {
         {value: 'career', label: translate('depth_nav_career')},
         {value: 'finance', label: translate('depth_nav_finance')},
         {value: 'health', label: translate('depth_nav_health')},
+        {value: 'love', label: translate('depth_nav_love')},
     ], [translate]);
 
     return (
@@ -54,6 +56,7 @@ const DepthTabsComponent = ({chart}: IDepthTabs) => {
             {section === 'career' ? <ChartCareerComponent chart={chart}/> : null}
             {section === 'finance' ? <ChartFinanceComponent chart={chart}/> : null}
             {section === 'health' ? <ChartHealthComponent chart={chart}/> : null}
+            {section === 'love' ? <ChartLoveComponent chart={chart}/> : null}
         </div>
     );
 };

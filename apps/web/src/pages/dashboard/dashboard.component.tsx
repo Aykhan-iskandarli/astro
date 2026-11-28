@@ -18,6 +18,7 @@ import {useGetTimeline, useGetYear} from 'pages/natal-chart/actions/natal-chart.
 import {useDashboardStyles} from './dashboard.style';
 
 const PAGES: {to: Routes; key: ITranslationKey; hint: ITranslationKey}[] = [
+    {to: Routes.lifePath, key: 'nav_life_path', hint: 'dash_hint_life_path'},
     {to: Routes.questions, key: 'nav_questions', hint: 'dash_hint_questions'},
     {to: Routes.yearForecast, key: 'nav_year', hint: 'dash_hint_year'},
     {to: Routes.today, key: 'nav_today', hint: 'dash_hint_today'},

@@ -131,6 +131,18 @@ def _point(pid: str, lon: float, speed: float | None, lagna_sign: int | None) ->
     }
 
 
+# Jaimini chara karakas, the seven-karaka scheme (Sun to Saturn; Rahu is left out, as in the 7-karaka school): the
+# planets ranked by their degree within the sign, highest first. The first is the Atmakaraka, the "soul significator".
+KARAKAS = ["atma", "amatya", "bhratri", "matri", "putra", "gnati", "dara"]
+KARAKA_PLANETS = ["sun", "moon", "mars", "mercury", "jupiter", "venus", "saturn"]
+
+
+def chara_karakas(grahas: list[dict]) -> list[dict]:
+    ranked = sorted((g for g in grahas if g["id"] in KARAKA_PLANETS), key=lambda g: -(g["longitude"] % 30))
+    return [{"karaka": k, "planet": g["id"], "degreeInSign": round(g["longitude"] % 30, 4), "sign": g["sign"],
+             "house": g["house"]} for k, g in zip(KARAKAS, ranked)]
+
+
 def calculate(birth: BirthData, now: datetime | None = None, **_options) -> dict:
     time_unknown = birth.time_unknown
     utc = resolve_utc(birth.date, birth.time or time(12, 0), birth.timezone).utc
@@ -162,6 +174,7 @@ def calculate(birth: BirthData, now: datetime | None = None, **_options) -> dict
         "lagna": _point("lagna", lagna, None, lagna_sign) if lagna is not None else None,
         "grahas": grahas,
         "dasha": vimshottari(moon["longitude"], utc, now),
+        "charaKarakas": chara_karakas(grahas),
         "sadeSati": sade_sati(SIGNS.index(moon["sign"]), jd, today_jd),
     }
     from . import extras  # divisional charts, yogas, ashtakavarga (imports this module)

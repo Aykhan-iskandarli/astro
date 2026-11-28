@@ -18,6 +18,7 @@ const FooterComponent = () => {
                 <ul className={links}>
                     <li><Link to={Routes.natalChart}>{translate('nav_chart')}</Link></li>
                     <li><Link to={Routes.dashboard}>{translate('nav_dashboard')}</Link></li>
+                    <li><Link to={Routes.lifePath}>{translate('nav_life_path')}</Link></li>
                     <li><Link to={Routes.nameAnalysis}>{translate('nav_name')}</Link></li>
                     <li><Link to={Routes.today}>{translate('nav_today')}</Link></li>
                     <li><Link to={Routes.calendar}>{translate('nav_calendar')}</Link></li>

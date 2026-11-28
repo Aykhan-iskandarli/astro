@@ -322,6 +322,22 @@ def composite_chart(req: SynastryRequest) -> dict:
                                                   house_system=req.house_system)
 
 
+class CompositeTimelineRequest(SynastryRequest):
+    start: Date | None = None
+    days: int = Field(default=365, ge=1, le=400)
+
+
+@app.post("/api/charts/composite-timeline")
+def composite_timeline(req: CompositeTimelineRequest) -> dict:
+    """The couple's year: exact transits of the slow planets to the composite chart. Nothing is stored."""
+    from astra_engine.western import composite
+    start = req.start or DateTime.now(TimeZone.utc).date()
+    try:
+        return composite.timeline(_birth(req.first), _birth(req.second), start, req.days, house_system=req.house_system)
+    except ValueError as e:
+        raise HTTPException(status_code=422, detail=[str(e)]) from e
+
+
 def _utc(at: DateTime | None) -> DateTime | None:
     if at is not None and at.tzinfo is None:
         at = at.replace(tzinfo=TimeZone.utc)

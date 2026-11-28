@@ -14,6 +14,7 @@ import {IAcgProbe} from '../../actions/natal-chart.service';
 import {AcgLineModel} from '../../models/astrocartography.model';
 import {ACG_COLORS, ANGLE_DASH} from './astrocartography.helpers';
 import {useAstrocartographyPanelStyles} from './astrocartography-panel.style';
+import AcgCompareComponent from '../acg-compare/acg-compare.component';
 
 const W = 960;
 const H = 480;
@@ -210,6 +211,7 @@ const AstrocartographyPanelComponent = () => {
                     ) : <p className={classes.muted}>{translate('acg_place_hint')}</p>}
                 </section>
             </div>
+            <AcgCompareComponent/>
             <p className={classes.muted}>{translate('acg_note')}</p>
         </div>
     );

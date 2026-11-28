@@ -7,12 +7,13 @@ import {IProfectionYear} from 'pages/natal-chart/models/cycles.model';
  * (episodes), the slow planets' house ingresses and the profection years. Which points and houses belong to a question
  * is the traditional association only; nothing is scored beyond sorting, and every date comes from the engine.
  */
-export type Topic = 'career' | 'money' | 'move' | 'study' | 'health';
-export const TOPICS: Topic[] = ['career', 'money', 'move', 'study', 'health'];
+export type Topic = 'career' | 'money' | 'love' | 'move' | 'study' | 'health';
+export const TOPICS: Topic[] = ['career', 'money', 'love', 'move', 'study', 'health'];
 
 export const TOPIC_MAP: Record<Topic, {points: string[]; houses: number[]}> = {
     career: {points: ['mc', 'sun', 'saturn'], houses: [10, 6]},
     money: {points: ['venus', 'jupiter'], houses: [2, 8]},
+    love: {points: ['venus', 'moon', 'asc'], houses: [5, 7]},  // the Ascendant axis also carries the Descendant
     move: {points: ['moon', 'mc'], houses: [4, 9]},  // the MC axis also carries the IC (home)
     study: {points: ['mercury', 'jupiter'], houses: [3, 9]},
     health: {points: ['sun', 'moon', 'mars', 'asc'], houses: [6, 1, 12]},

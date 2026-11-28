@@ -18,6 +18,7 @@ import RetrogradeListComponent from 'pages/natal-chart/components/retrograde-lis
 import LunationListComponent from 'pages/sky/components/lunation-list/lunation-list.component';
 import TransitReadingComponent from 'pages/natal-chart/components/transit-reading/transit-reading.component';
 import YearSummaryComponent from './components/year-summary/year-summary.component';
+import YearTasksComponent from './components/year-tasks/year-tasks.component';
 import YearRhythmComponent from './components/year-rhythm/year-rhythm.component';
 import YearSolarComponent from './components/year-solar/year-solar.component';
 import YearStagesComponent from './components/year-stages/year-stages.component';
@@ -150,6 +151,7 @@ function YearForecastComponent() {
 
                         {data.timeUnknown ? <Alert type='info' showIcon title={translate('year_time_unknown')}/> : null}
 
+                        {part === 'summary' ? <YearTasksComponent data={data}/> : null}
                         {part === 'summary' ? <YearSummaryComponent data={data}/> : null}
                         {part === 'rhythm' ? <YearRhythmComponent data={data}/> : null}
                         {part === 'solar' ? <YearSolarComponent data={data}/> : null}

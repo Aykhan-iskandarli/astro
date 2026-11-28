@@ -16,6 +16,7 @@ const NAV = [
     {to: Routes.default, key: 'nav_home', end: true},
     {to: Routes.natalChart, key: 'nav_chart', end: false},
     {to: Routes.dashboard, key: 'nav_dashboard', end: false},
+    {to: Routes.lifePath, key: 'nav_life_path', end: false},
     {to: Routes.nameAnalysis, key: 'nav_name', end: false},
     {to: Routes.today, key: 'nav_today', end: false},
     {to: Routes.profiles, key: 'nav_profiles', end: false},
@@ -32,7 +33,7 @@ const FORECAST = [
     {to: Routes.pastEvents, key: 'nav_events', end: false},
     {to: Routes.rectification, key: 'nav_rect', end: false},
 ] as const;
-const MOBILE_NAV = [...NAV.slice(0, 5), ...FORECAST, ...NAV.slice(5)];
+const MOBILE_NAV = [...NAV.slice(0, 6), ...FORECAST, ...NAV.slice(6)];
 
 const HeaderComponent = () => {
     const translate = useLocalization();
@@ -121,7 +122,7 @@ const HeaderComponent = () => {
                     {translate('site_name')}
                 </Link>
                 <nav className={nav} aria-label={translate('nav_main')}>
-                    {NAV.slice(0, 5).map((n) => (
+                    {NAV.slice(0, 6).map((n) => (
                         <NavLink key={n.to} to={n.to} end={n.end} className={navClass}>{translate(n.key)}</NavLink>
                     ))}
                     <div ref={groupRef} className={group}>
@@ -137,7 +138,7 @@ const HeaderComponent = () => {
                             </div>
                         ) : null}
                     </div>
-                    {NAV.slice(5).map((n) => (
+                    {NAV.slice(6).map((n) => (
                         <NavLink key={n.to} to={n.to} end={n.end} className={navClass}>{translate(n.key)}</NavLink>
                     ))}
                 </nav>

@@ -11,6 +11,7 @@ export const API = {
     returns: '/api/charts/returns',
     progressions: '/api/charts/progressions',
     composite: '/api/charts/composite',
+    compositeTimeline: '/api/charts/composite-timeline',
     timeline: '/api/charts/timeline',
     cycles: '/api/charts/cycles',
     chineseCompatibility: '/api/chinese/compatibility',

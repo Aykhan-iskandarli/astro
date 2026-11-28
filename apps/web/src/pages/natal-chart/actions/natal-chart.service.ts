@@ -3,6 +3,7 @@ import {API} from 'core/configs/api.config';
 import {IBirthInput} from 'store/store';
 import NatalChartModel from '../models/natal-chart.model';
 import RectificationModel, {IRectificationRequest} from '../models/rectification.model';
+import CompositeTimelineModel from '../models/composite-timeline.model';
 import DestinyMatrixModel from '../models/destiny-matrix.model';
 import PlaceModel from '../models/place.model';
 import TransitsModel from '../models/transits.model';
@@ -148,6 +149,13 @@ export const getProgressions = (input: IBirthInput, target: string): Promise<Pro
     return axiosPublic.post(API.progressions, {...input, target})
         .then((res) => {
             return new ProgressionModel(res.data);
+        });
+};
+
+export const getCompositeTimeline = (first: IBirthInput, second: IBirthInput, start: string, days: number): Promise<CompositeTimelineModel> => {
+    return axiosPublic.post(API.compositeTimeline, {first, second, start, days, houseSystem: first.houseSystem})
+        .then((res) => {
+            return new CompositeTimelineModel(res.data);
         });
 };
 

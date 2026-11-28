@@ -1,6 +1,7 @@
 import {formatDegree, formatOrb, glyph, POINT_GLYPHS, SIGN_GLYPHS} from 'core/helpers/astro';
 import useLocalization, {useContent} from 'assets/lang';
 import {ChartPointModel} from '../../models/natal-chart.model';
+import KarmicRetroComponent from '../karmic-retro/karmic-retro.component';
 import {useKarmicPanelStyles} from './karmic-panel.style';
 import {IKarmicPanel, INodeContact} from './karmic-panel';
 
@@ -139,6 +140,8 @@ const KarmicPanelComponent = ({chart}: IKarmicPanel) => {
                     </section>
                 ) : null}
             </div>
+
+            <KarmicRetroComponent chart={chart}/>
 
             <p className={classes.note}>{translate('karmic_more')}</p>
         </div>

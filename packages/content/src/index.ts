@@ -14,7 +14,7 @@ type Tree = {[key: string]: string | Tree};
 const isTree = (v: unknown): v is Tree => typeof v === 'object' && v !== null && !Array.isArray(v);
 
 /** `over` on top of `base`, key by key: anything `over` has not translated yet stays as in `base`. */
-const overlay = (base: Tree, over: Tree): Tree => {
+export const overlay = (base: Tree, over: Tree): Tree => {
     const out: Tree = {...base};
     Object.entries(over).forEach(([k, v]) => {
         const b = out[k];
